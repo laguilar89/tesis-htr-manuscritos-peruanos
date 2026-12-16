@@ -1,0 +1,25 @@
+# No publicar datos, salidas, modelos ni credenciales
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.zip
+/data/raw/
+/data/processed/
+/data/*.png
+/data/*.jpg
+/data/*.jpeg
+/data/*.tif
+/data/*.tiff
+/data/dataset*.csv
+/results/*.csv
+/results/*.json
+/results/*.png
+/results/*.pdf
